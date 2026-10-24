@@ -1,0 +1,59 @@
+{
+  "baseline_archive": "Mini_Banking_Bonus1_STEP3_REPLICATION_VERIFIED.zip",
+  "verification_date": "2026-10-21",
+  "execution_environment": "local Linux two independent subprocesses + SQLite temporary directories, NOT 3 Ubuntu VMs",
+  "results": {
+    "crash_process_sigkill": {
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "skip": 0,
+      "timeout": 0,
+      "exit_code": 0
+    },
+    "bootstrap_recovery": {
+      "tests": 24,
+      "pass": 24,
+      "fail": 0,
+      "skip": 0,
+      "timeout": 0,
+      "exit_code": 0
+    },
+    "initial_sync_safety": {
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "skip": 0,
+      "timeout": 0,
+      "exit_code": 0
+    },
+    "initial_sync_600_failover_retry": {
+      "test_scenario": 1,
+      "pass": 1,
+      "exit_code": 0
+    },
+    "regression": {
+      "tests": 160,
+      "subtests": 58,
+      "pass": 160,
+      "subtests_pass": 58,
+      "fail": 0,
+      "skip": 0,
+      "timeout": 0,
+      "exit_code": 0
+    }
+  },
+  "observed_prior_failure": "Baseline full regression initially failed 4 assertions due missing server.env, client.env, data/, logs/ in source ZIP. After adding local sample env files and empty scaffolds, 160+58 passed.",
+  "timeout_root_cause_caveat": "Historical listener timeout did NOT reproduce on the original unchanged test in this environment; definitive cause unobservable from old logs. Old harness did not promptly detect child exit or capture meaningful diagnostics. Test harness now checks subprocess exit, readiness layers, uniquely reserves 4 ports, deadlines and stdout/stderr.",
+  "fault_model_limitations": [
+    "Crash-stop healthy network only; two nodes have no quorum/partition fencing",
+    "Backup crash after durable persist but before ACK leaves primary failed closed; manual reconciliation/rejoin needed for availability",
+    "Not tested on three Ubuntu VMs",
+    "SQLite ResourceWarning in legacy initial sync test helpers caused by sqlite3.connect context not closing the connection on exit. Core database_connection closes connections."
+  ],
+  "unchanged_source_files": [
+    "server/database.py",
+    "server/banking_service.py",
+    "client/cluster_client.py"
+  ]
+}

@@ -1,0 +1,51 @@
+[STEP 9] TCP listening on 127.0.0.1:33973 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:38655 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:40029 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:34221 (threaded; max_clients=1)
+[STEP 9] TCP listening on 127.0.0.1:34847 (threaded; max_clients=2)
+[STEP 9] TCP listening on 127.0.0.1:32847 (threaded; max_clients=2)
+[STEP 9] TCP listening on 127.0.0.1:35787 (threaded; max_clients=1)
+[STEP 9] TCP listening on 127.0.0.1:39345 (threaded; max_clients=1)
+[STEP 9] TCP listening on 127.0.0.1:40969 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:33177 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:41807 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:38093 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:37437 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:41285 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:41255 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:45459 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:45419 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:40471 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:42579 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:45421 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:44855 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:43155 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:38083 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:34355 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:45403 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:46117 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:46763 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:40319 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:33101 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:38389 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:42757 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:34417 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:40589 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:39545 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:40607 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:46141 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:33315 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:44531 (threaded; max_clients=5)
+PASS [demo-only server proof]: isolated presentation database confirmed
+PASS [after-restart balances]: {'A1001': 1000, 'A1002': 500, 'A1003': 162}
+PASS [durability + idempotency]: committed data and request IDs survived restart
+PASS: restart verification completed; persisted replay made no new ledger entry
+PASS [demo-only server proof]: isolated presentation database confirmed
+[STEP 9] TCP listening on 127.0.0.1:42445 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:35855 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:42555 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:42241 (threaded; max_clients=5)
+----------------------------------------------------------------------
+Ran 160 tests in 26.733s
+
+OK

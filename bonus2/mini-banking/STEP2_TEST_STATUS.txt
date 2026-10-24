@@ -1,0 +1,14 @@
+STEP 2 — Initial Synchronization (2026-10-20)
+Baseline SHA-256: bf0fba9ce1b58d662f9872919a0cf8cd5cf5bfc3e7ac14886043d7a8a903895a
+Files changed: server/cluster.py; docs/BONUS1_CLUSTER_FA.md
+Files added: tests_manual/test_initial_sync.py; tests_manual/test_initial_sync_safety.py; STEP2_TEST_STATUS.txt
+
+Unit safety checks: 8 tests PASS, exit code 0, using /usr/bin/python3.
+Acceptance scenario: see tests_manual/test_initial_sync.py and attached local log. Checks:
+primary=600, backup=500 before sync; backup READY with balance=600 and request ID;
+primary SIGKILL, backup promotion, retry does not produce 700; old primary fenced;
+promoted backup restart retains data.
+Historical 160 regression tests and VM-based live test are NOT certified by this step.
+Network partition / split brain NOT solved by this step.
+Do not reset production DBs. Separate standalone writer on A during bootstrap is unsupported.
+Related regression attempt: tests/test_database.py and tests/test_banking.py via /opt/pyvenv/bin/python -m pytest; TIMEOUT (exit 124 after 18 seconds, no completed result). No pass claim.

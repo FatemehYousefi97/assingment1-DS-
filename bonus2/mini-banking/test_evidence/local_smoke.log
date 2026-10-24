@@ -1,0 +1,11 @@
+INITIAL {'status': 'success', 'node': 'A', 'role': 'PRIMARY', 'healthy': True, 'failure_reason': None} {'status': 'success', 'node': 'B', 'role': 'BACKUP', 'healthy': True, 'failure_reason': None}
+DEPOSIT {'status': 'success', 'request_id': 'test-123', 'action': 'deposit', 'account': 'A1001', 'balance': 1050, 'amount': 50, 'balance_before': 1000, 'replayed': False}
+DUPLICATE {'status': 'success', 'request_id': 'test-123', 'action': 'deposit', 'account': 'A1001', 'balance': 1050, 'amount': 50, 'balance_before': 1000, 'replayed': True}
+CONFLICT {'status': 'error', 'error': {'code': 'REQUEST_ID_CONFLICT', 'message': 'request_id was already used for another operation'}, 'request_id': 'test-123'}
+BALANCE {'status': 'success', 'request_id': '91c8e729-a46e-4bc5-b895-89a6ba1abe04', 'action': 'balance', 'account': 'A1001', 'balance': 1050}
+PROMOTED {'status': 'success', 'node': 'B', 'role': 'PRIMARY', 'healthy': True, 'failure_reason': None}
+RETRY {'status': 'success', 'request_id': 'test-123', 'action': 'deposit', 'account': 'A1001', 'balance': 1050, 'amount': 50, 'balance_before': 1000, 'replayed': True}
+AFTER_FAILOVER {'status': 'success', 'request_id': 'test-124', 'action': 'withdraw', 'account': 'A1001', 'balance': 1025, 'amount': 25, 'balance_before': 1050, 'replayed': False}
+BALANCE {'status': 'success', 'request_id': '41353730-c338-4bd5-8627-374827dcecdd', 'action': 'balance', 'account': 'A1001', 'balance': 1025}
+OLD_PRIMARY_RETURN_CODE None
+ARTIFACT /tmp/bank-cluster-ewi5os0h

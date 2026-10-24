@@ -1,0 +1,7 @@
+PASS: Primary=600 Backup=500 before synchronization
+PASS: Promotion forbidden before bootstrap READY
+PASS: Initial sync copied balance=600 and durable request history
+PASS: Forced SIGKILL / automatic promotion / balance=600 / retry not 700
+PASS: Old Primary fenced after promotion
+PASS: Restart of promoted Backup preserves balance
+RESULT: PASS

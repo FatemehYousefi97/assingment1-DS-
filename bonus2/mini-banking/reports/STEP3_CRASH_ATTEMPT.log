@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/data/step3_work/mini-banking/tests_manual/test_step3_crash_windows.py", line 84, in <module>
+    scenario(pt)
+    ~~~~~~~~^^^^
+  File "/mnt/data/step3_work/mini-banking/tests_manual/test_step3_crash_windows.py", line 48, in scenario
+    eventually(lambda:status(1)['bootstrap']=='BOOTSTRAPPING')
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/step3_work/mini-banking/tests_manual/test_step3_crash_windows.py", line 22, in eventually
+    raise AssertionError('condition timed out')
+AssertionError: condition timed out

@@ -1,0 +1,5 @@
+VERIFIED STATUS 2026-10-20
+Local two-process smoke test: PASS (deposit, dedup, conflicting request ID, promotion after primary kill, replay after promotion, withdraw after promotion).
+Original regression rerun: INCOMPLETE / timed out. Original baseline log exists but does not prove full suite pass.
+Not executed: three-VM deployment, physical VM shutdown, network partition, fault-injection crash at every commit stage, sustained concurrent load, safe old-primary rejoin.
+Known limitation: reboot/rejoin of old primary is not automated; two-node timeout is NOT split-brain safe.

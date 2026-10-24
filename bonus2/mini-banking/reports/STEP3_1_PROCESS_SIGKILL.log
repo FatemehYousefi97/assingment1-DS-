@@ -1,0 +1,21 @@
+test_01_crash_before_replication (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_01_crash_before_replication) ... ok
+test_02_crash_during_replication_before_backup_durable (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_02_crash_during_replication_before_backup_durable) ... ok
+test_03_crash_after_backup_durable_before_ack (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_03_crash_after_backup_durable_before_ack) ... ok
+test_04_crash_before_primary_commit (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_04_crash_before_primary_commit) ... ok
+test_05_crash_after_backup_ack_before_primary_commit (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_05_crash_after_backup_ack_before_primary_commit) ... ok
+test_06_crash_after_primary_commit (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_06_crash_after_primary_commit) ... ok
+test_07_crash_before_client_response (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_07_crash_before_client_response) ... ok
+test_08_retry_after_lost_response_without_process_crash (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_08_retry_after_lost_response_without_process_crash) ... ok
+test_09_duplicate_request_id (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_09_duplicate_request_id) ... ok
+test_10_same_request_id_different_payload (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_10_same_request_id_different_payload) ... ok
+test_11_backup_ack_lost_after_durable (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_11_backup_ack_lost_after_durable) ... ok
+test_12_healthy_replicas_same_durable_business_history (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_12_healthy_replicas_same_durable_business_history) ... ok
+test_13_failed_replication_never_returns_success_or_negative_balance (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_13_failed_replication_never_returns_success_or_negative_balance) ... ok
+test_14_bootstrap_ready_is_separate_from_listener (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_14_bootstrap_ready_is_separate_from_listener) ... ok
+test_15_bootstrap_ack_lost_then_same_snapshot_retry (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_15_bootstrap_ack_lost_then_same_snapshot_retry) ... ok
+test_16_fail_fast_on_child_startup_error (tests_manual.test_step3_crash_windows.TwoNodeHarness.test_16_fail_fast_on_child_startup_error) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 28.781s
+
+OK

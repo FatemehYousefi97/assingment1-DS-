@@ -1,0 +1,4 @@
+# Phase 2 / Substep 1: NO third-party Python dependencies.
+# Python >=3.11 (see .python-version). Runtime Python/SQLite versions are
+# printed by: python -m scripts.check_environment
+# Future external packages must be listed here with explicit versions.

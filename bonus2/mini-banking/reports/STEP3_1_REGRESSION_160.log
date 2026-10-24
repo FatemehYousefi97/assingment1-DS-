@@ -1,0 +1,214 @@
+test_parallel_tcp_deposits_have_exactly_one_ledger_entry_each (test_acid_network.TcpAcidTests.test_parallel_tcp_deposits_have_exactly_one_ledger_entry_each) ... [STEP 9] TCP listening on 127.0.0.1:40359 (threaded; max_clients=5)
+ok
+test_parallel_tcp_failed_withdrawals_never_reduce_balance (test_acid_network.TcpAcidTests.test_parallel_tcp_failed_withdrawals_never_reduce_balance) ... [STEP 9] TCP listening on 127.0.0.1:42223 (threaded; max_clients=5)
+ok
+test_parallel_tcp_replays_apply_at_most_once (test_acid_network.TcpAcidTests.test_parallel_tcp_replays_apply_at_most_once) ... [STEP 9] TCP listening on 127.0.0.1:44795 (threaded; max_clients=5)
+ok
+test_busy_database_returns_retriable_error_without_record (test_banking.BankingTests.test_busy_database_returns_retriable_error_without_record) ... ok
+test_deposit_and_withdraw_and_history (test_banking.BankingTests.test_deposit_and_withdraw_and_history) ... ok
+test_exact_balance_withdrawal_is_allowed (test_banking.BankingTests.test_exact_balance_withdrawal_is_allowed) ... ok
+test_exception_while_recording_rolls_back_balance (test_banking.BankingTests.test_exception_while_recording_rolls_back_balance) ... ok
+test_idempotent_replay_and_conflicting_request_id (test_banking.BankingTests.test_idempotent_replay_and_conflicting_request_id) ... ok
+test_initial_balances (test_banking.BankingTests.test_initial_balances) ... ok
+test_insufficient_funds_preserves_balance_and_records_error (test_banking.BankingTests.test_insufficient_funds_preserves_balance_and_records_error) ... ok
+test_overflow_does_not_mutate (test_banking.BankingTests.test_overflow_does_not_mutate) ... ok
+test_parallel_replays_apply_only_once (test_banking.BankingTests.test_parallel_replays_apply_only_once) ... ok
+test_parallel_unique_deposits_no_lost_updates (test_banking.BankingTests.test_parallel_unique_deposits_no_lost_updates) ... ok
+test_parallel_withdrawals_never_go_negative (test_banking.BankingTests.test_parallel_withdrawals_never_go_negative) ... ok
+test_reopen_sees_committed_balance (test_banking.BankingTests.test_reopen_sees_committed_balance) ... ok
+test_repeated_failed_withdraw_remains_failure (test_banking.BankingTests.test_repeated_failed_withdraw_remains_failure) ... ok
+test_unknown_account_rejected_and_recorded (test_banking.BankingTests.test_unknown_account_rejected_and_recorded) ... ok
+test_client_config_cli (test_cli.ConfigCliTests.test_client_config_cli) ... ok
+test_server_config_cli (test_cli.ConfigCliTests.test_server_config_cli) ... ok
+test_limit_rejects_excess_client_then_permit_reused (test_concurrency.ThreadedTcpTests.test_limit_rejects_excess_client_then_permit_reused) ... [STEP 9] TCP listening on 127.0.0.1:41451 (threaded; max_clients=1)
+ok
+test_slow_client_does_not_block_fast_client (test_concurrency.ThreadedTcpTests.test_slow_client_does_not_block_fast_client) ... [STEP 9] TCP listening on 127.0.0.1:43863 (threaded; max_clients=2)
+ok
+test_two_workers_admitted_third_busy (test_concurrency.ThreadedTcpTests.test_two_workers_admitted_third_busy) ... [STEP 9] TCP listening on 127.0.0.1:39449 (threaded; max_clients=2)
+ok
+test_worker_error_does_not_stop_listener_or_leak_permit (test_concurrency.ThreadedTcpTests.test_worker_error_does_not_stop_listener_or_leak_permit) ... [STEP 9] TCP listening on 127.0.0.1:41557 (threaded; max_clients=1)
+ok
+test_worker_timeout_releases_capacity (test_concurrency.ThreadedTcpTests.test_worker_timeout_releases_capacity) ... [STEP 9] TCP listening on 127.0.0.1:44817 (threaded; max_clients=1)
+ok
+test_account_id_is_unique (test_database.DatabaseTests.test_account_id_is_unique) ... ok
+test_connect_refuses_missing_db_without_creating_file (test_database.DatabaseTests.test_connect_refuses_missing_db_without_creating_file) ... ok
+test_connections_are_independent (test_database.DatabaseTests.test_connections_are_independent) ... ok
+test_default_balances (test_database.DatabaseTests.test_default_balances) ... ok
+test_failed_operation_can_reference_unknown_account (test_database.DatabaseTests.test_failed_operation_can_reference_unknown_account) ... ok
+test_incompatible_future_schema_rejected (test_database.DatabaseTests.test_incompatible_future_schema_rejected) ... ok
+test_init_creates_file_and_two_tables (test_database.DatabaseTests.test_init_creates_file_and_two_tables) ... ok
+test_operations_reject_invalid_amount_or_status (test_database.DatabaseTests.test_operations_reject_invalid_amount_or_status) ... ok
+test_operations_requires_unique_request_id (test_database.DatabaseTests.test_operations_requires_unique_request_id) ... ok
+test_schema_constraints_reject_fractional_balance (test_database.DatabaseTests.test_schema_constraints_reject_fractional_balance) ... ok
+test_schema_constraints_reject_negative_balance (test_database.DatabaseTests.test_schema_constraints_reject_negative_balance) ... ok
+test_second_init_preserves_changed_balance (test_database.DatabaseTests.test_second_init_preserves_changed_balance) ... ok
+test_successful_direct_sql_survives_connection_reopen (test_database.DatabaseTests.test_successful_direct_sql_survives_connection_reopen) ... ok
+test_transaction_rollback_after_simulated_failure (test_database.DatabaseTests.test_transaction_rollback_after_simulated_failure) ... ok
+test_two_table_changes_rollback_together (test_database.DatabaseTests.test_two_table_changes_rollback_together)
+A controlled fault before COMMIT undoes balance AND operation insert. ... ok
+test_two_table_committed_changes_survive_reopen (test_database.DatabaseTests.test_two_table_committed_changes_survive_reopen)
+Schema can durably store balance+request result in one transaction. ... ok
+test_wal_full_and_busy_timeout_per_connection (test_database.DatabaseTests.test_wal_full_and_busy_timeout_per_connection) ... ok
+test_python_version (test_environment.EnvironmentTests.test_python_version) ... ok
+test_samples_exist (test_environment.EnvironmentTests.test_samples_exist) ... ok
+test_scaffold_folders (test_environment.EnvironmentTests.test_scaffold_folders) ... ok
+test_sqlite_in_memory (test_environment.EnvironmentTests.test_sqlite_in_memory) ... ok
+test_standard_library_modules (test_environment.EnvironmentTests.test_standard_library_modules) ... ok
+test_connection_without_request_logging_stays_safe (test_error_handling.ErrorHandlingTests.test_connection_without_request_logging_stays_safe) ... [STEP 9] TCP listening on 127.0.0.1:46881 (threaded; max_clients=5)
+ok
+test_incomplete_request_returns_framing_error (test_error_handling.ErrorHandlingTests.test_incomplete_request_returns_framing_error) ... [STEP 9] TCP listening on 127.0.0.1:39311 (threaded; max_clients=5)
+ok
+test_invalid_amount_returns_error_no_mutation (test_error_handling.ErrorHandlingTests.test_invalid_amount_returns_error_no_mutation) ... [STEP 9] TCP listening on 127.0.0.1:46461 (threaded; max_clients=5)
+ok
+test_invalid_json_logged_as_validation_error (test_error_handling.ErrorHandlingTests.test_invalid_json_logged_as_validation_error) ... [STEP 9] TCP listening on 127.0.0.1:39479 (threaded; max_clients=5)
+ok
+test_oversized_request_returns_framing_error (test_error_handling.ErrorHandlingTests.test_oversized_request_returns_framing_error) ... [STEP 9] TCP listening on 127.0.0.1:46261 (threaded; max_clients=5)
+ok
+test_request_timeout_returns_safe_error (test_error_handling.ErrorHandlingTests.test_request_timeout_returns_safe_error) ... [STEP 9] TCP listening on 127.0.0.1:38233 (threaded; max_clients=5)
+ok
+test_server_start_stop_are_logged (test_error_handling.ErrorHandlingTests.test_server_start_stop_are_logged) ... [STEP 9] TCP listening on 127.0.0.1:37133 (threaded; max_clients=5)
+ok
+test_successful_balance_gets_request_log_no_sensitive_data (test_error_handling.ErrorHandlingTests.test_successful_balance_gets_request_log_no_sensitive_data) ... [STEP 9] TCP listening on 127.0.0.1:42865 (threaded; max_clients=5)
+ok
+test_unexpected_processing_error_does_not_crash_server_or_leak_details (test_error_handling.ErrorHandlingTests.test_unexpected_processing_error_does_not_crash_server_or_leak_details) ... [STEP 9] TCP listening on 127.0.0.1:44375 (threaded; max_clients=5)
+ok
+test_unexpected_sqlite_error_returns_database_error_with_same_id (test_error_handling.ErrorHandlingTests.test_unexpected_sqlite_error_returns_database_error_with_same_id) ... [STEP 9] TCP listening on 127.0.0.1:40279 (threaded; max_clients=5)
+ok
+test_unknown_account_balance_returns_business_error (test_error_handling.ErrorHandlingTests.test_unknown_account_balance_returns_business_error) ... [STEP 9] TCP listening on 127.0.0.1:33585 (threaded; max_clients=5)
+ok
+test_error_probe_rejects_demo_before_required_step_3 (test_grading_compliance.GradingComplianceTests.test_error_probe_rejects_demo_before_required_step_3) ... [STEP 9] TCP listening on 127.0.0.1:44687 (threaded; max_clients=5)
+ok
+test_error_probe_rejects_production_listener_before_any_money (test_grading_compliance.GradingComplianceTests.test_error_probe_rejects_production_listener_before_any_money) ... [STEP 9] TCP listening on 127.0.0.1:37033 (threaded; max_clients=5)
+ok
+test_grading_errors_full_tcp_evidence_and_actual_jsonl (test_grading_compliance.GradingComplianceTests.test_grading_errors_full_tcp_evidence_and_actual_jsonl) ... [STEP 9] TCP listening on 127.0.0.1:39195 (threaded; max_clients=5)
+ok
+test_isolated_24_parallel_withdrawals_and_halfway_rollback (test_grading_compliance.GradingComplianceTests.test_isolated_24_parallel_withdrawals_and_halfway_rollback) ... ok
+test_creates_local_configs (test_initialization.InitializationTests.test_creates_local_configs) ... ok
+test_missing_example_fails (test_initialization.InitializationTests.test_missing_example_fails) ... ok
+test_rerun_preserves_existing_data_and_config (test_initialization.InitializationTests.test_rerun_preserves_existing_data_and_config) ... ok
+test_creates_parent_and_valid_json_lines (test_logging.EventLoggingTests.test_creates_parent_and_valid_json_lines) ... ok
+test_does_not_emit_unknown_fields_or_raw_bank_data (test_logging.EventLoggingTests.test_does_not_emit_unknown_fields_or_raw_bank_data) ... ok
+test_error_level_does_not_leak_exception_message (test_logging.EventLoggingTests.test_error_level_does_not_leak_exception_message) ... ok
+test_explicit_required_metadata_survives_formatter (test_logging.EventLoggingTests.test_explicit_required_metadata_survives_formatter) ... ok
+test_initial_log_file_permissions_restrict_other_users (test_logging.EventLoggingTests.test_initial_log_file_permissions_restrict_other_users) ... ok
+test_logger_setup_is_idempotent_not_duplicate_entries (test_logging.EventLoggingTests.test_logger_setup_is_idempotent_not_duplicate_entries) ... ok
+test_many_threads_produce_parseable_and_complete_records (test_logging.EventLoggingTests.test_many_threads_produce_parseable_and_complete_records) ... ok
+test_unusable_log_parent_raises_on_startup (test_logging.EventLoggingTests.test_unusable_log_parent_raises_on_startup) ... ok
+test_connect_and_receive_balance (test_network.TcpServerTests.test_connect_and_receive_balance) ... [STEP 9] TCP listening on 127.0.0.1:41383 (threaded; max_clients=5)
+ok
+test_eof_before_newline_does_not_crash_listener (test_network.TcpServerTests.test_eof_before_newline_does_not_crash_listener) ... [STEP 9] TCP listening on 127.0.0.1:40623 (threaded; max_clients=5)
+ok
+test_fragmented_tcp_request (test_network.TcpServerTests.test_fragmented_tcp_request) ... [STEP 9] TCP listening on 127.0.0.1:42953 (threaded; max_clients=5)
+ok
+test_limit_of_one_response_per_connection (test_network.TcpServerTests.test_limit_of_one_response_per_connection) ... [STEP 9] TCP listening on 127.0.0.1:36493 (threaded; max_clients=5)
+ok
+test_oversized_request_is_rejected_and_listener_survives (test_network.TcpServerTests.test_oversized_request_is_rejected_and_listener_survives) ... [STEP 9] TCP listening on 127.0.0.1:34445 (threaded; max_clients=5)
+ok
+test_timeout_does_not_crash_listener (test_network.TcpServerTests.test_timeout_does_not_crash_listener) ... [STEP 9] TCP listening on 127.0.0.1:34527 (threaded; max_clients=5)
+ok
+test_balance_cannot_supply_amount (test_protocol_network.ProtocolSocketTests.test_balance_cannot_supply_amount) ... [STEP 9] TCP listening on 127.0.0.1:36241 (threaded; max_clients=5)
+ok
+test_duplicate_key (test_protocol_network.ProtocolSocketTests.test_duplicate_key) ... [STEP 9] TCP listening on 127.0.0.1:36601 (threaded; max_clients=5)
+ok
+test_invalid_json_then_valid_request_server_survives (test_protocol_network.ProtocolSocketTests.test_invalid_json_then_valid_request_server_survives) ... [STEP 9] TCP listening on 127.0.0.1:33195 (threaded; max_clients=5)
+ok
+test_invalid_money_amount (test_protocol_network.ProtocolSocketTests.test_invalid_money_amount) ... [STEP 9] TCP listening on 127.0.0.1:36883 (threaded; max_clients=5)
+ok
+test_no_request_id (test_protocol_network.ProtocolSocketTests.test_no_request_id) ... [STEP 9] TCP listening on 127.0.0.1:39031 (threaded; max_clients=5)
+ok
+test_unsupported_action (test_protocol_network.ProtocolSocketTests.test_unsupported_action) ... [STEP 9] TCP listening on 127.0.0.1:38273 (threaded; max_clients=5)
+ok
+test_valid_operations_hit_database (test_protocol_network.ProtocolSocketTests.test_valid_operations_hit_database) ... [STEP 9] TCP listening on 127.0.0.1:41893 (threaded; max_clients=5)
+ok
+test_wrong_utf8_code (test_protocol_network.ProtocolSocketTests.test_wrong_utf8_code) ... [STEP 9] TCP listening on 127.0.0.1:35761 (threaded; max_clients=5)
+ok
+test_abrupt_exit_after_both_writes_before_commit_rolls_back (test_recovery.ProcessRecoveryTests.test_abrupt_exit_after_both_writes_before_commit_rolls_back) ... ok
+test_abrupt_exit_after_update_before_ledger_insert_rolls_back (test_recovery.ProcessRecoveryTests.test_abrupt_exit_after_update_before_ledger_insert_rolls_back) ... ok
+test_commit_before_response_then_abrupt_exit_is_durable (test_recovery.ProcessRecoveryTests.test_commit_before_response_then_abrupt_exit_is_durable) ... ok
+test_failed_withdraw_committed_and_replayed_after_restart (test_recovery.ProcessRecoveryTests.test_failed_withdraw_committed_and_replayed_after_restart) ... ok
+test_wal_recovery_without_checkpoint (test_recovery.ProcessRecoveryTests.test_wal_recovery_without_checkpoint) ... ok
+test_duplicate_key_rejected (test_settings.SettingsTests.test_duplicate_key_rejected) ... ok
+test_examples_load (test_settings.SettingsTests.test_examples_load) ... ok
+test_invalid_ipv4_rejected (test_settings.SettingsTests.test_invalid_ipv4_rejected) ... ok
+test_invalid_port_rejected (test_settings.SettingsTests.test_invalid_port_rejected) ... ok
+test_malformed_line_rejected (test_settings.SettingsTests.test_malformed_line_rejected) ... ok
+test_max_clients_must_be_positive (test_settings.SettingsTests.test_max_clients_must_be_positive) ... ok
+test_missing_config_file_rejected (test_settings.SettingsTests.test_missing_config_file_rejected) ... ok
+test_traversal_db_path_rejected (test_settings.SettingsTests.test_traversal_db_path_rejected) ... ok
+test_audit_detects_manual_corruption (test_step10_final_demo.FinalDemoTests.test_audit_detects_manual_corruption) ... ok
+test_demo_settings_never_match_production (test_step10_final_demo.FinalDemoTests.test_demo_settings_never_match_production) ... ok
+test_full_network_flow_and_resume_is_idempotent (test_step10_final_demo.FinalDemoTests.test_full_network_flow_and_resume_is_idempotent) ... [STEP 9] TCP listening on 127.0.0.1:42063 (threaded; max_clients=5)
+[STEP 9] TCP listening on 127.0.0.1:34409 (threaded; max_clients=5)
+ok
+test_initialization_and_reset_leave_real_database_untouched (test_step10_final_demo.FinalDemoTests.test_initialization_and_reset_leave_real_database_untouched) ... ok
+test_production_listener_not_allowed_as_presentation_server (test_step10_final_demo.FinalDemoTests.test_production_listener_not_allowed_as_presentation_server) ... PASS [demo-only server proof]: isolated presentation database confirmed
+PASS [after-restart balances]: {'A1001': 1000, 'A1002': 500, 'A1003': 162}
+PASS [durability + idempotency]: committed data and request IDs survived restart
+PASS: restart verification completed; persisted replay made no new ledger entry
+PASS [demo-only server proof]: isolated presentation database confirmed
+[STEP 9] TCP listening on 127.0.0.1:35755 (threaded; max_clients=5)
+ok
+test_refuses_production_config_pointing_to_demo_database (test_step10_final_demo.FinalDemoTests.test_refuses_production_config_pointing_to_demo_database) ... ok
+test_resume_requires_existing_demo_database (test_step10_final_demo.FinalDemoTests.test_resume_requires_existing_demo_database) ... ok
+test_retry_same_id_when_busy (test_step10_final_demo.FinalDemoTests.test_retry_same_id_when_busy) ... ok
+test_persistent_server_busy_does_not_falsely_pass (test_step9_operations.BusyRetryDemoTests.test_persistent_server_busy_does_not_falsely_pass) ... ok
+test_transient_server_busy_retries_with_same_request_id (test_step9_operations.BusyRetryDemoTests.test_transient_server_busy_retries_with_same_request_id) ... ok
+test_custom_settings_loaded (test_step9_operations.ConfigStep9Tests.test_custom_settings_loaded) ... ok
+test_invalid_backup_count_rejected (test_step9_operations.ConfigStep9Tests.test_invalid_backup_count_rejected) ... ok
+test_invalid_log_max_bytes_rejected (test_step9_operations.ConfigStep9Tests.test_invalid_log_max_bytes_rejected) ... ok
+test_optional_values_default_for_existing_private_config (test_step9_operations.ConfigStep9Tests.test_optional_values_default_for_existing_private_config) ... ok
+test_cannot_change_logger_settings_midstream (test_step9_operations.RotatingLoggingTests.test_cannot_change_logger_settings_midstream) ... ok
+test_log_bad_settings_silently_preserves_bank_flow (test_step9_operations.RotatingLoggingTests.test_log_bad_settings_silently_preserves_bank_flow) ... ok
+test_post_rotation_files_are_private (test_step9_operations.RotatingLoggingTests.test_post_rotation_files_are_private) ... ok
+test_reader_counts_active_and_archives (test_step9_operations.RotatingLoggingTests.test_reader_counts_active_and_archives) ... ok
+test_reader_rejects_corrupt_jsonl (test_step9_operations.RotatingLoggingTests.test_reader_rejects_corrupt_jsonl) ... ok
+test_reader_rejects_missing_event (test_step9_operations.RotatingLoggingTests.test_reader_rejects_missing_event) ... ok
+test_reader_rejects_missing_file (test_step9_operations.RotatingLoggingTests.test_reader_rejects_missing_file) ... ok
+test_reader_rejects_sensitive_fields (test_step9_operations.RotatingLoggingTests.test_reader_rejects_sensitive_fields) ... ok
+test_rotates_and_limits_archives (test_step9_operations.RotatingLoggingTests.test_rotates_and_limits_archives) ... ok
+test_rotation_maintains_whitelist (test_step9_operations.RotatingLoggingTests.test_rotation_maintains_whitelist) ... ok
+test_demo_invalid_connection_does_not_claim_success (test_step9_operations.SafeDemoNetworkTests.test_demo_invalid_connection_does_not_claim_success) ... [STEP 9] TCP listening on 127.0.0.1:43563 (threaded; max_clients=5)
+ok
+test_demo_is_100_percent_read_only (test_step9_operations.SafeDemoNetworkTests.test_demo_is_100_percent_read_only) ... [STEP 9] TCP listening on 127.0.0.1:46263 (threaded; max_clients=5)
+ok
+test_diagnostics_read_only_with_rotated_logs (test_step9_operations.SafeDemoNetworkTests.test_diagnostics_read_only_with_rotated_logs) ... [STEP 9] TCP listening on 127.0.0.1:45405 (threaded; max_clients=5)
+ok
+test_audit_detects_corrupted_arithmetic (test_transactions.AcidTransactionTests.test_audit_detects_corrupted_arithmetic) ... ok
+test_audit_detects_corrupted_ledger_chain (test_transactions.AcidTransactionTests.test_audit_detects_corrupted_ledger_chain) ... ok
+test_audit_detects_direct_account_edit (test_transactions.AcidTransactionTests.test_audit_detects_direct_account_edit) ... ok
+test_audit_is_read_only (test_transactions.AcidTransactionTests.test_audit_is_read_only) ... ok
+test_audit_rejects_extra_unseeded_account (test_transactions.AcidTransactionTests.test_audit_rejects_extra_unseeded_account) ... ok
+test_audit_success_and_failure_ledger (test_transactions.AcidTransactionTests.test_audit_success_and_failure_ledger) ... ok
+test_begin_immediate_second_writer_waits_for_commit (test_transactions.AcidTransactionTests.test_begin_immediate_second_writer_waits_for_commit) ... ok
+test_busy_database_fails_without_partial_ledger_record (test_transactions.AcidTransactionTests.test_busy_database_fails_without_partial_ledger_record) ... ok
+test_constraint_prevents_negative_balance_at_sql_layer (test_transactions.AcidTransactionTests.test_constraint_prevents_negative_balance_at_sql_layer) ... ok
+test_empty_seeded_bank_audit (test_transactions.AcidTransactionTests.test_empty_seeded_bank_audit) ... ok
+test_high_contention_no_lost_updates_and_complete_ledger (test_transactions.AcidTransactionTests.test_high_contention_no_lost_updates_and_complete_ledger) ... ok
+test_high_contention_withdrawals_are_bounded (test_transactions.AcidTransactionTests.test_high_contention_withdrawals_are_bounded) ... ok
+test_parallel_retry_same_id_updates_once (test_transactions.AcidTransactionTests.test_parallel_retry_same_id_updates_once) ... ok
+test_rollback_undoes_update_and_insert_as_one_unit (test_transactions.AcidTransactionTests.test_rollback_undoes_update_and_insert_as_one_unit) ... ok
+test_wal_reader_keeps_snapshot_through_writer_commit (test_transactions.AcidTransactionTests.test_wal_reader_keeps_snapshot_through_writer_commit) ... ok
+test_wal_snapshot_reader_sees_committed_state_only (test_transactions.AcidTransactionTests.test_wal_snapshot_reader_sees_committed_state_only) ... ok
+test_action_must_be_supported (test_validation.ProtocolValidationTests.test_action_must_be_supported) ... ok
+test_balance_forbids_amount_and_extra_keys (test_validation.ProtocolValidationTests.test_balance_forbids_amount_and_extra_keys) ... ok
+test_duplicate_keys_are_rejected (test_validation.ProtocolValidationTests.test_duplicate_keys_are_rejected) ... ok
+test_duplicate_keys_in_nested_objects_are_rejected (test_validation.ProtocolValidationTests.test_duplicate_keys_in_nested_objects_are_rejected) ... ok
+test_empty_and_incomplete_json (test_validation.ProtocolValidationTests.test_empty_and_incomplete_json) ... ok
+test_error_response_consistent_envelope (test_validation.ProtocolValidationTests.test_error_response_consistent_envelope) ... ok
+test_invalid_account_identifier (test_validation.ProtocolValidationTests.test_invalid_account_identifier) ... ok
+test_max_positive_sqlite_integer (test_validation.ProtocolValidationTests.test_max_positive_sqlite_integer) ... ok
+test_missing_invalid_request_id (test_validation.ProtocolValidationTests.test_missing_invalid_request_id) ... ok
+test_money_must_be_positive_exact_integer (test_validation.ProtocolValidationTests.test_money_must_be_positive_exact_integer) ... ok
+test_money_requests_require_amount_and_no_extra_fields (test_validation.ProtocolValidationTests.test_money_requests_require_amount_and_no_extra_fields) ... ok
+test_non_utf8_rejected (test_validation.ProtocolValidationTests.test_non_utf8_rejected) ... ok
+test_nonstandard_numeric_constants_rejected (test_validation.ProtocolValidationTests.test_nonstandard_numeric_constants_rejected) ... ok
+test_rejected_request_keeps_valid_request_id_for_correlation (test_validation.ProtocolValidationTests.test_rejected_request_keeps_valid_request_id_for_correlation) ... ok
+test_root_must_be_object (test_validation.ProtocolValidationTests.test_root_must_be_object) ... ok
+test_valid_balance (test_validation.ProtocolValidationTests.test_valid_balance) ... ok
+test_valid_deposit (test_validation.ProtocolValidationTests.test_valid_deposit) ... ok
+test_valid_withdraw (test_validation.ProtocolValidationTests.test_valid_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 160 tests in 18.846s
+
+OK

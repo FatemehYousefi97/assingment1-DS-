@@ -1,0 +1,13 @@
+test_conflicting_history_never_overwritten (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_conflicting_history_never_overwritten) ... ok
+test_corrupted_transfer_no_change_no_promotion (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_corrupted_transfer_no_change_no_promotion) ... ok
+test_install_failure_rolls_back_all_business_rows (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_install_failure_rolls_back_all_business_rows) ... ok
+test_promoted_backup_protected (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_promoted_backup_protected) ... ok
+test_restart_unready_does_not_promote (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_restart_unready_does_not_promote) ... ok
+test_seeded_stale_backup_and_history (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_seeded_stale_backup_and_history) ... ok
+test_truncated_snapshot_no_change (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_truncated_snapshot_no_change) ... ok
+test_unrecognized_non_seed_data_never_overwritten (tests_manual.test_initial_sync_safety.SyncSafetyTests.test_unrecognized_non_seed_data_never_overwritten) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.093s
+
+OK
